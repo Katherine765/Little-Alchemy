@@ -1,0 +1,9 @@
+what this project is
+an attempted replication of little alchemy 1's logic and look
+all code written by me
+
+resourcefulness
+little alchemy is a game about resourcefulness
+i was resourceful when making it because i make my code access the original game's images and combinations
+like with most of my coding projects, i also used the resources of python, pygame, vscode, git, etc.
+and to learn how to do things ive used youtube, books, etc.
