@@ -2,7 +2,7 @@ import bs4, pickle, requests
 
 # create items file
 items = []
-for i in range(1, 623):
+for i in range(0, 623):
     if i==117:
         items.append('frankenstein\'s-monster')
         continue

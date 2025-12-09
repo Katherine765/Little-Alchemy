@@ -4,8 +4,8 @@ from PIL import Image, ImageTk
 
 cW=850 ; sW=175 ; H=600 ; SS=70
 
-# for file in os.listdir('assets'):
-#     os.remove(f'assets\\{file}')
+for file in os.listdir('assets'):
+    os.remove(f'assets\\{file}')
 
 # what if something spawns on top of something that it combines with
 
@@ -16,7 +16,7 @@ with open('items.txt') as f:
 class Game:
     def __init__(s):
         s.tk = tk.Tk()
-        s.tk.title('Little Alchemy')
+        s.tk.title('Little Alchemy 2')
         s.tk.configure(bg='#260026')
         s.tk.geometry(f'{sW+cW}x{H}')
         s.c = tk.Canvas(s.tk, width=cW, height=H, bg='#260026',highlightthickness=0)
@@ -36,7 +36,7 @@ class Game:
 
     def addAsset(s, name):
         if not f'{name}.png' in os.listdir('assets'):
-            number = items.index(name) + 1
+            number = items.index(name)
             url = f'https://hints.littlealchemy2.com/icons/{number}.svg'
             result = requests.get(url)
             with open(f'assets\\{name}.svg', 'wb') as f:
@@ -104,4 +104,4 @@ class Game:
         s.c.coords(s.draggingItem, x, y)
 
 
-g = Game()
+Game()
