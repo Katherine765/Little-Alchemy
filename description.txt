@@ -7,3 +7,8 @@ little alchemy is a game about resourcefulness
 i was resourceful when making it because i make my code access the original game's images and combinations
 like with most of my coding projects, i also used the resources of python, pygame, vscode, git, etc.
 and to learn how to do things ive used youtube, books, etc.
+
+ai usage
+to write scrollFrame class
+to convert svg to png
+when i search random things like how to delete files or what the name of a binding is, the result is often ai 
