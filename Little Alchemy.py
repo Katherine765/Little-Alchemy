@@ -4,8 +4,8 @@ from PIL import Image, ImageTk
 
 cW=850 ; sW=175 ; H=600 ; SS=70
 
-for file in os.listdir('assets'):
-    os.remove(f'assets\\{file}')
+# for file in os.listdir('assets'):
+#     os.remove(f'assets\\{file}')
 
 # what if something spawns on top of something that it combines with
 
