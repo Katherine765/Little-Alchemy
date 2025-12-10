@@ -2,10 +2,10 @@ import cairosvg, os, random, pickle, requests, scrollFrame, tkinter as tk
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image, ImageTk
 
-cW=850 ; sW=175 ; H=600 ; SS=70
+cW=900 ; sW=175 ; H=600 ; SS=70
 
-for file in os.listdir('assets'):
-    os.remove(f'assets\\{file}')
+# for file in os.listdir('assets'):
+#     os.remove(f'assets\\{file}')
 
 # what if something spawns on top of something that it combines with
 
@@ -94,12 +94,13 @@ class Game:
                     del s.cItems[s.draggingItem]
                     del s.cItems[item]
                     return
-        if max(SS/2, min(e.x, cW-SS/2)) == cW-SS/2:
+        if e.x > cW-SS/2:
+            print('item deleted')
             s.c.delete(s.draggingItem)
             del s.cItems[s.draggingItem]
         s.draggingItem = None
     def moveItem(s, e):
-        x = max(SS/2, min(e.x, cW-SS/2))
+        x = max(SS/2, e.x)
         y = max(SS/2, min(e.y, H-SS/2))
         s.c.coords(s.draggingItem, x, y)
 
